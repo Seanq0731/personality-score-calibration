@@ -128,9 +128,9 @@ and the local demonstration changes.
 The previously discussed historical reduction in research MAE is not a result
 verified by this project and is not reproduced or claimed here. No raw lab
 inputs, participant-derived statistics, historical research outputs, or private
-credentials are included. The GitHub repository is initially private.
-Authorization for public distribution of lab-associated source and a public
-license have not been established by preparing this demonstration.
+credentials are included. Published as a portfolio demonstration at Sean Qin's
+direction. No project-wide open-source license has been added; third-party
+components retain their applicable licenses and rights.
 
 Generated `data/` and `outputs/` folders are excluded by `.gitignore`. The
 downloadable working copy includes fictional example inputs and aggregate demo

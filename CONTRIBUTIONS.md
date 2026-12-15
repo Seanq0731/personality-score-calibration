@@ -29,7 +29,7 @@ Changes for the demonstration:
 - Documentation separating simulated outcomes from historical research results.
 
 This is an adaptation, not an independently implemented clean-room work or a
-byte-identical archive of the original script. Creating a local demonstration
-does not establish authorization or a license for public distribution of
-lab-associated code. The repository is initially uploaded privately; permission
-for public distribution of lab-associated source has not been recorded.
+byte-identical archive of the original script. Initially prepared privately,
+the repository was made public at Sean Qin's direction for portfolio review.
+No project-wide open-source license has been added; this adaptation does not
+grant rights to third-party code or research materials.
